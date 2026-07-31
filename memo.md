@@ -1,6 +1,6 @@
 # Memo: Intent Capture & Outbound Activation for ClickPost's ICP
 
-**Author:** [Your Name] · **Role:** AI Engineer Intern (Take-Home) · **Scope:** ClickPost's US D2C ICP ($5M–$100M GMV)
+**Author:** Nisarg · **Role:** AI Engineer Intern (Take-Home) · **Scope:** ClickPost's US D2C ICP ($5M–$100M GMV)
 
 ---
 
