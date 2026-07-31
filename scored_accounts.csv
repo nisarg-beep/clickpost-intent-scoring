@@ -1,0 +1,26 @@
+rank,brand,intent_score,signals_counted,signals_total,top_reason
+1,Brooklinen,15.0,3,3,"BBB complaint: return confirmed delivered May 20 2026, refund still unpaid weeks past the promised 5-7 day window, shifting explanations fro..."
+2,Solo Stove,12.5,3,3,"BBB complaint: charged 15% restocking fee on item damaged by shipper, called practice 'nefarious', refused full refund in favor of store cre..."
+3,Chubbies,10.0,2,2,"Multiple recent reviews report month-long shipping delays, non-updating tracking, unresponsive support; one reviewer notes support quality d..."
+4,Rothy's,10.0,2,3,Lost-package case where FedEx confirmed empty box on arrival and Rothy's disputed responsibility; separate case of a return not logged in th...
+5,Vuori,10.0,3,3,"Aggregated reviews report misleading delivery timelines at checkout, paid expedited shipping failing to arrive on time, unresponsive returns..."
+6,Native Deodorant,10.0,2,2,"PissedConsumer aggregate (2.1/5): frequent complaints about defective/leaking products, wrong or missing orders, refund/billing issues, and ..."
+7,Blueland,9.0,2,2,"BBB complaint: partial refund (72%) issued for undelivered order, unresponsive to follow-up questions, no phone support..."
+8,Outdoor Voices,7.5,2,3,"Reviewer describes non-returnable items being refused return despite being unworn with tags still attached, no apology or resolution offered..."
+9,True Classic,7.5,2,2,"Recent Trustpilot review: return process called lengthy, 3-week original shipping plus ~1 month return processing time..."
+10,Magic Spoon,5.0,1,1,"Aggregated PissedConsumer data (1.8/5 rating): frequent delivery issues, packaging failures, no live phone support, billing errors and refun..."
+11,Manscaped,5.0,1,1,BBB/reviews: contradiction between promised prepaid return shipping label and being charged for return shipping; separate case of order inve...
+12,Jones Road Beauty,5.0,1,2,"Recurring complaint pattern of automated-feeling 'delay' emails arriving after orders have already been delivered, suggesting a disconnect b..."
+13,Tushy,5.0,1,1,"PissedConsumer aggregate: recurring complaints about delays with exchanges/refunds/subscription cancellations, unresponsive AI-only support,..."
+14,Liquid Death,4.0,1,1,Confirmed via their own returns page URL (liquiddeath.loopreturns.com) that Liquid Death currently uses Loop Returns - a named ClickPost com...
+15,Parade,4.0,1,1,Parade's returns center page is confirmed 'Powered by AfterShip' - a named ClickPost competitor...
+16,Kosas,2.5,1,1,"Trustpilot review: order didn't ship on time as promised, no response to email/voicemail/Instagram messages for over a week, customer had to..."
+17,Ridge Wallet,2.5,1,1,Aggregated Trustpilot reviews (mostly positive overall) include a recurring theme of delayed responses on warranty/support claims - a modera...
+18,Our Place,2.5,1,1,"BBB complaint: returned pan with proof of delivery never refunded despite company confirmation of receipt, customer describes situation as f..."
+19,Feastables,0.0,0,1,No signals within time-box window
+20,Olipop,0.0,0,1,No signals within time-box window
+21,Poppi,0.0,0,1,No signals within time-box window
+22,Graza,0.0,0,1,No signals within time-box window
+23,Caraway,0.0,0,1,No signals within time-box window
+24,Beardbrand,0.0,0,1,No signals within time-box window
+25,Momofuku Goods,0.0,0,1,No signals within time-box window
