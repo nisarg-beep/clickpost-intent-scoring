@@ -11,7 +11,7 @@ returns confirmed delivered but refunds stuck past the promised 5-7 day window, 
 shifting explanations from support each time.
 
 **LinkedIn message:**
-> Hi [Name] — noticed a few recent reviews flagging refund delays even after Brooklinen
+> Hi Billy May — noticed a few recent reviews flagging refund delays even after Brooklinen
 > confirms a return was received (one BBB case cited weeks past your stated 5-7 day
 > window). That gap between "return received" and "refund issued" is usually a systems
 > visibility problem, not a policy one. We built ClickPost to close exactly that gap for
@@ -20,7 +20,7 @@ shifting explanations from support each time.
 **Follow-up email:**
 > Subject: The refund gap we noticed in your recent reviews
 >
-> Hi [Name],
+> Hi Billy May,
 >
 > Following up on my LinkedIn note — a few Brooklinen customers have recently flagged
 > that refunds aren't going out even after a return is confirmed received (one BBB
@@ -47,7 +47,7 @@ the shipper (calling the practice "nefarious"), plus a refund taking a month pas
 stated 10-14 day policy.
 
 **LinkedIn message:**
-> Hi [Name] — saw a BBB complaint where a Solo Stove customer was charged a restocking
+> Hi John Larson — saw a BBB complaint where a Solo Stove customer was charged a restocking
 > fee on an item damaged in transit, and separately, a refund that took nearly a month
 > past your stated 10-14 day window. Both point to the same root issue: no automated
 > way to distinguish shipping-damage returns from standard ones, or to enforce refund
@@ -56,7 +56,7 @@ stated 10-14 day policy.
 **Follow-up email:**
 > Subject: Restocking fees on shipping-damaged returns — quick thought
 >
-> Hi [Name],
+> Hi John Larson,
 >
 > Wanted to follow up on my note — I came across a BBB complaint where a customer was
 > charged a restocking fee on a Solo Stove item that arrived damaged from the carrier,
@@ -82,7 +82,7 @@ month-long shipping delays, non-updating tracking, and one return sitting unproc
 for ~6 months; a reviewer noted support quality dropped since a company buyout.
 
 **LinkedIn message:**
-> Hi [Name] — noticed several recent Chubbies reviews mentioning tracking that stops
+> Hi John Larson — noticed several recent Chubbies reviews mentioning tracking that stops
 > updating mid-transit and one return that sat unprocessed for months. Post-acquisition
 > transitions often expose gaps like this in the post-purchase stack. We work with D2C
 > brands to give customers (and support teams) real-time visibility instead of static
@@ -91,7 +91,7 @@ for ~6 months; a reviewer noted support quality dropped since a company buyout.
 **Follow-up email:**
 > Subject: Tracking visibility gap in recent Chubbies reviews
 >
-> Hi [Name],
+> Hi John Larson,
 >
 > Following up — a pattern in recent Chubbies reviews caught my eye: tracking numbers
 > that stop updating mid-shipment, and at least one case of a return sitting
@@ -118,7 +118,7 @@ empty-box case where Rothy's disputed responsibility; recent review citing no wo
 CS phone line.
 
 **LinkedIn message:**
-> Hi [Name] — came across a case where a Rothy's order got stuck in customs for months
+> Hi Dayna Quanbeck — came across a case where a Rothy's order got stuck in customs for months
 > with no resolution, and another where a package arrived empty and responsibility
 > got disputed between Rothy's and the carrier. Both point to a lack of proactive
 > exception handling on international/carrier issues. We help D2C brands catch and
@@ -127,7 +127,7 @@ CS phone line.
 **Follow-up email:**
 > Subject: Customs delays & carrier disputes in recent Rothy's feedback
 >
-> Hi [Name],
+> Hi Dayna Quanbeck,
 >
 > Wanted to follow up — I noticed a review describing a Rothy's order stuck in customs
 > for 3+ months with no update from support, and a separate case where a package
@@ -153,7 +153,7 @@ paid expedited shipping failing to arrive on time, and refunds taking nearly a m
 against a stated ~10-day window.
 
 **LinkedIn message:**
-> Hi [Name] — a few recent Vuori reviews flagged delivery estimates at checkout not
+> Hi Heather Archibald — a few recent Vuori reviews flagged delivery estimates at checkout not
 > matching reality, including paid expedited orders arriving late, plus refunds taking
 > close to a month against your ~10 day policy. Both are solvable with more accurate,
 > real-time delivery estimation and refund SLA enforcement. Curious if this is on your
@@ -162,7 +162,7 @@ against a stated ~10-day window.
 **Follow-up email:**
 > Subject: Checkout delivery estimates vs. actual — recent Vuori feedback
 >
-> Hi [Name],
+> Hi Heather Archibald,
 >
 > Following up on my note — recent Vuori reviews point to a gap between what's promised
 > at checkout (including paid expedited shipping) and what customers actually

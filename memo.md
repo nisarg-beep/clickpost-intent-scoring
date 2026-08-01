@@ -34,7 +34,9 @@ nothing about post-purchase experience specifically — a trap the brief itself 
    half weight 91-180 days, excluded beyond that. Brand score = sum of all weighted signals.
    Output: `scored_accounts.csv`, fully re-runnable and auditable.
 3. **Activate (Layer 4):** For the top 5 scored brands, wrote a LinkedIn message + follow-up email
-   per brand, each referencing the *specific* captured signal — not generic personalization.
+   per brand, each referencing the *specific* captured signal — not generic personalization. 
+   When i did this i found out that Solo Stove and Chubbies have the same CEO under the same parent company yet i have drafted
+   the message for both. 
 
 ---
 
